@@ -3,8 +3,9 @@ Now that you've installed ArduCOSMOS its time to get started gathering telemetry
 
 ### Hardware
 The first step in almost any arduino project will be setting up the hardware (AKA creating a circuit). We'll keep it simple for now. I'll be using an Arduino Uno, a 10k-Ohm LDR (photoresistor), and a "regular" 10k-Ohm resistor. I'll be wiring them up like this:
-![Wiring Diagram](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Wiring diagram for a 10k-Ohm LDR connected to an Arduino uno")
-TODO Replace above image with fritzing image ^^^
+![Wiring Diagram](https://user-images.githubusercontent.com/30194593/39883946-8c37d900-5488-11e8-9ea7-0a939cd5e3e6.png "Wiring diagram for a 10k-Ohm LDR connected to an Arduino uno")
+
+[Click here to go to the board view (instead of the schematic)](https://user-images.githubusercontent.com/30194593/39884005-beeaeda6-5488-11e8-8507-e4ccfce1907d.png)
 
 If you want to test whether this works or not you could run the following basic program in an arduino sketch:
 ```cpp
