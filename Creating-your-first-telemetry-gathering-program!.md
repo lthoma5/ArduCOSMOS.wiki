@@ -1,5 +1,5 @@
 ## Creating your first telemetry gathering program!
-Now that you've installed ArduCOSMOS its time to get started gathering telemetry. In this small project we'll be covering how to set up both the arduino side as well as the COSMOS side for a simple circuit that has an LDR. Our goal will be to analogRead() the value of the LDR and send it off to COSMOS for analysis and graphing.
+Now that you've installed ArduCOSMOS its time to get started gathering telemetry. In this small project we'll be covering how to set up both the arduino side as well as the COSMOS side for a simple circuit that has an LDR as a sensor we want to get data about. You can replace the LDR with any other data source (like an Inertial Measurement Unit or rotary encoder) you like when you get to your own projects. Our goal will be to analogRead() the value of the LDR and send it off to COSMOS for analysis and graphing.
 
 ### Hardware
 The first step in almost any arduino project will be setting up the hardware (AKA creating a circuit). We'll keep it simple for now. I'll be using an Arduino Uno, a 10k-Ohm LDR (photoresistor), and a "regular" 10k-Ohm resistor. I'll be wiring them up like this:
