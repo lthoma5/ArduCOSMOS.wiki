@@ -28,7 +28,11 @@ If you already have experience using cosmos, then set up a simple telemetry pack
 
 Now that you've obtained COSMOS, we can create a directory somewhere for this COSMOS project. I personally keep mine in `~/Documents/cosmos_projects` so I can easily find them back at a later point in time, but feel free to use any directory (you have full access to).
 
-Now in this directory, create/initialize a new COSMOS project. I'll be calling my project.....drumroll please....light! To do this, first cd into your cosmos projects directory, `cd ~/Documents/cosmos_projects` in my case, and then create the project using `cosmos install light`. If you are experiencing issues due to the cosmos command not being found, please reboot your computer and/or use the default terminal (in my case on Mac OS X El Capitan the default terminal works fine, but my ZSH iTerm setup doesn't :(. Continue on using this terminal if you experience any further issues). Now we'll want to move into this directory, so lets execute `cd light`.
+Now in this directory, create/initialize a new COSMOS project. I'll be calling my project "light". To do this, first cd into your cosmos projects directory, `cd ~/Documents/cosmos_projects` in my case, and then create the project using `cosmos install light`. Now we'll want to move into this directory, so lets execute `cd light`.
+
+_If you are experiencing issues due to the cosmos command not being found, please reboot your computer and/or use the default terminal (in my case on Mac OS X El Capitan the default terminal works fine, but my ZSH iTerm setup doesn't :(. Continue on using this terminal if you experience any further issues)._
+
+_On Windows you'll likely need to run `cosmosenv.bat` in your command prompt first if you're experiencing any issues. This was located in `C:\COSMOS\cosmosenv.bat` for me. Please note that I, the author of this project, primarily use Linux and Mac OS. So please feel free to contribute any windows-specific instructions_
 
 I'm afraid I won't be covering COSMOS in any real depth, since I consider that outside the scope of this wiki (page). If you at any point in time wish to know more, please refer to [COSMOS's official documentation](http://cosmosrb.com/docs/home/). Furthermore, please don't let COSMOS scare you away, yes....to say it's complex and a pain to get used to would be an understatement, but once you pull through you have a great tool at your fingertips!
 
